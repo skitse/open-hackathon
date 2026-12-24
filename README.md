@@ -46,9 +46,10 @@
 | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | 1 月 18 日前后 | 1,700 美元 | 4,273 | 没核对 |
 | [PICO Space Program](https://pico-space-program.devpost.com/) | 2 月 1 日前后 | 66,000 美元 | 1,998 | 没核对 |
 | [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.devpost.com/) | 3 月 11 日前后 | 50,000 美元 | 1,694 | 没核对 |
-| [HackOut! 2027](https://hackout-branchout.devpost.com/) | 2 月 1 日前后 | 3,000 美元 | 463 | 没核对 |
 
 前两场的规则都写明，巴西、魁北克、俄罗斯、克里米亚、古巴、伊朗、朝鲜等地的居民不能参加。
+
+想看更全的比赛列表，去[黑123](https://hack123.henryht.sh/)，那里收了九百多场，也汇总了小红书上的找队友帖。这里只列我们自己读过规则或者想打的。
 
 ## 怎么加入
 

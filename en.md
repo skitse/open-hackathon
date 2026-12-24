@@ -27,9 +27,10 @@ Registrations are from the [Devpost listing](https://devpost.com/hackathons?chal
 | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | Jan 18 | USD 1,700 | 4,273 | Not checked |
 | [PICO Space Program](https://pico-space-program.devpost.com/) | Feb 1 | USD 66,000 | 1,998 | Not checked |
 | [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.devpost.com/) | Mar 11 | USD 50,000 | 1,694 | Not checked |
-| [HackOut! 2027](https://hackout-branchout.devpost.com/) | Feb 1 | USD 3,000 | 463 | Not checked |
 
 The first two exclude residents of some places, including Brazil, Quebec, Russia, Crimea, Cuba, Iran and North Korea.
+
+For a much longer list, see [Hack123](https://hack123.henryht.sh/en), which covers more than 900 hackathons and also collects team-up posts.
 
 ## How do I join a team?
 
