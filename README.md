@@ -43,7 +43,7 @@
 |---|---|---|---|---|
 | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | 1 月 12 日 00:00 | 10,000 美元 | 8,833 | 成年人，个人或组队 |
 | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | 1 月 26 日 09:00 | 30,000 美元 | 7,812 | 成年人，个人或组队 |
-| [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | 1 月 18 日前后 | 1,700 美元 | 4,273 | 没核对 |
+| [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | 1 月 18 日前后 | 1,700 美元 | 4,273 | 高中生和大学生（据黑123） |
 | [PICO Space Program](https://pico-space-program.devpost.com/) | 2 月 1 日前后 | 66,000 美元 | 1,998 | 没核对 |
 | [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.devpost.com/) | 3 月 11 日前后 | 50,000 美元 | 1,694 | 没核对 |
 

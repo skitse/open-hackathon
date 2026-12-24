@@ -24,7 +24,7 @@ Registrations are from the [Devpost listing](https://devpost.com/hackathons?chal
 |---|---|---|---|---|
 | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | Jan 11, 08:00 Pacific | USD 10,000 | 8,833 | Adults, solo or team |
 | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | Jan 25, 17:00 Pacific | USD 30,000 | 7,812 | Adults, solo or team |
-| [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | Jan 18 | USD 1,700 | 4,273 | Not checked |
+| [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | Jan 18 | USD 1,700 | 4,273 | High school and university students, per Hack123 |
 | [PICO Space Program](https://pico-space-program.devpost.com/) | Feb 1 | USD 66,000 | 1,998 | Not checked |
 | [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.devpost.com/) | Mar 11 | USD 50,000 | 1,694 | Not checked |
 
