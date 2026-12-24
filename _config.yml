@@ -1,0 +1,16 @@
+title: open-hackathon
+description: 2027 年 1 月到 3 月还能参加的线上黑客松清单：截止时间、奖金、能不能组队，以及怎么找队友。
+url: https://skitse.github.io
+baseurl: /open-hackathon
+lang: zh-CN
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope: {path: ""}
+    values: {layout: default, lang: zh-CN}
+  - scope: {path: "en.md"}
+    values:
+      layout: default
+      lang: en
+      description: "Online hackathons and developer contests open in January to March 2027, with deadlines, prizes, team rules, and a way to find teammates."

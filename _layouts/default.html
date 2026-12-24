@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="alternate" hreflang="zh-CN" href="{{ '/' | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ '/en.html' | absolute_url }}">
+<style>
+:root{color-scheme:light dark}
+body{max-width:60rem;margin:0 auto;padding:2rem 1rem 4rem;font:1rem/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+h1{font-size:1.7rem;line-height:1.35}h2{font-size:1.25rem;margin-top:2.5rem}
+table{display:block;overflow-x:auto;border-collapse:collapse;font-size:.93rem}
+th,td{border-bottom:1px solid #8886;padding:.5rem .7rem;text-align:left;vertical-align:top;min-width:6rem}
+</style>
+</head>
+<body>
+{{ content }}
+</body>
+</html>
