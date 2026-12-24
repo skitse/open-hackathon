@@ -1,0 +1,21 @@
+name: 推荐一场比赛 / Suggest a contest
+description: 发现了没列出来的比赛
+title: "[比赛] "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: 官方链接 / Official link
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: 截止时间和时区 / Deadline and time zone
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得打 / Why it is worth it
+      description: 有没有保底奖、能不能组队、领奖要不要到场。

@@ -1,0 +1,26 @@
+name: 我想加入 / Join
+description: 想一起打某一场比赛
+title: "[加入] "
+body:
+  - type: input
+    id: contest
+    attributes:
+      label: 想打哪一场 / Which contest
+    validations:
+      required: true
+  - type: textarea
+    id: skills
+    attributes:
+      label: 会什么，想做哪一部分 / What you can do
+      description: 不会写代码也行。
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: 每周大概能花多少时间 / Hours per week
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: 请不要写手机号、身份证、银行卡。Please do not post private information.
